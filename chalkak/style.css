@@ -1,0 +1,48 @@
+/* 찰칵 CHALKAK web: black like the app, Chalkak orange accent */
+:root {
+  --bg: #ffffff;
+  --text: #1c1a17;
+  --muted: #6e6860;
+  --line: #e7e2da;
+  --accent: #e8650f;
+  --card: #f7f4ef;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111113;
+    --text: #f2eee8;
+    --muted: #9c958b;
+    --line: #2c2a27;
+    --accent: #ff7a1a;
+    --card: #1a1917;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", "PingFang SC", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  line-height: 1.7;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+main { max-width: 680px; margin: 0 auto; padding: 32px max(16px, env(safe-area-inset-right)) 64px max(16px, env(safe-area-inset-left)); }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 700; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+.brand span { color: var(--accent); font-weight: 600; letter-spacing: 1.5px; font-size: 13px; }
+.langs { display: flex; flex-wrap: wrap; gap: 6px; margin: 18px 0 8px; }
+.langs a { font-size: 13px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--text); }
+h1 { font-size: 24px; margin: 20px 0 4px; }
+h2 { font-size: 17px; margin: 28px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+section + section { margin-top: 56px; padding-top: 8px; border-top: 3px solid var(--line); }
+p, li { font-size: 15px; }
+ul { padding-left: 20px; }
+.muted { color: var(--muted); font-size: 13px; }
+a { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin: 16px 0; }
+details { border-bottom: 1px solid var(--line); padding: 10px 0; }
+summary { cursor: pointer; font-weight: 600; font-size: 15px; }
+footer { margin-top: 40px; font-size: 13px; color: var(--muted); display: flex; gap: 16px; flex-wrap: wrap; }
